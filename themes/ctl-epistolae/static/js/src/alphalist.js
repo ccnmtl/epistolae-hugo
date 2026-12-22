@@ -1,4 +1,3 @@
-/* eslint-env jquery */
 
 (function() {
     var list = {letters: []};
